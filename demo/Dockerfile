@@ -2,7 +2,7 @@
 # Pinned Linux env for building the site, so the Remotion render is reproducible
 # (fixed Debian fonts/Chrome instead of the runner's). Off macOS, emoji become Noto.
 # Build from the repo root: `docker buildx build -f demo/Dockerfile -o dist .`
-FROM node:26-bookworm-slim@sha256:bc0a2afd3b74ce12222fc8bab99271e66257f021078f5f4a5d687a77d280c1d9 AS build
+FROM node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS build
 
 # Chrome Headless Shell libs + fonts; fonts-noto-color-emoji keeps ✅/🚫 in colour.
 RUN apt-get update && apt-get install -y --no-install-recommends \
